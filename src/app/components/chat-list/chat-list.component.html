@@ -1,0 +1,9 @@
+<div class="chat-list-container">
+  <h2>Your Chats</h2>
+  <button (click)="startNewChat()">Start New Chat</button>
+  <ul>
+    <li *ngFor="let chat of chats" (click)="viewChat(chat.id)">
+      {{ chat.chatName }}
+    </li>
+  </ul>
+</div>
